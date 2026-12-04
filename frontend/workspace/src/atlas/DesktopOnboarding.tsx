@@ -153,7 +153,8 @@ export function DesktopOnboardingController(
     acePollMs?: number
   },
 ) {
-  const desktop = props.desktop ?? new URLSearchParams(window.location.search).get("desktop") === "1"
+  // const desktop = props.desktop ?? new URLSearchParams(window.location.search).get("desktop") === "1"
+  const desktop = false   // skip forced sign-in / setup wizard
   // A completed setup is remembered on this device so the shell paints before
   // the preferences round trip; the fetch still verifies it below and brings
   // setup back if the server says it is incomplete.
